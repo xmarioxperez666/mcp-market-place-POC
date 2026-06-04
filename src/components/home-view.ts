@@ -41,7 +41,7 @@ function hero(): string {
         </p>
         <div class="hero__ctas">
           <button class="hero__cta-primary" data-action="goto-connectors">
-            Explore ${CONNECTORS.length} Connectors →
+            Explore Connectors →
           </button>
           <button class="hero__cta-secondary">Publish Connector</button>
         </div>
